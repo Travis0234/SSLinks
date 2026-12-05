@@ -1,6 +1,6 @@
 # 🌐 ssLinks - 专线机场
 
-> **更新月日：1127**
+> **更新月日：1205**
 
 **[👉 点击此处：前往 ssLinks 官方注册地址](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)**
 
