@@ -20,12 +20,13 @@
 * **官网：** [ssLinks](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
 * **我的邀请码：** [https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
 * **行业地位：** **专线接入**，**很早就上了毒药榜**的老牌专线机场。
-* **博客评测：** [ssLinks 专线机场](https://travisblog.qzz.io/article/sslinks-review)
+* 🎁 最新优惠码与测速见博客评测：[ssLinks 专线机场](https://travisblog.qzz.io/article/sslinks-review)
 
 ---
 
 ### ⚡ 技术规格与优势
 * **专线线路：** **专线接入**。
+* **协议支持：** **SS** 与 **Vless**。
 * **资历：** **很早就上了毒药榜**。
 
 ---
