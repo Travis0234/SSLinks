@@ -40,7 +40,7 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://www.duyaoss.com/uploaded/20260723_6a622cc760c0b.jpg)
+![测速实测](images/sslinks-speed.jpg)
 
 测速图来源：毒药（2026.07.23 晚测速，联通）
 
