@@ -12,7 +12,6 @@
 * **官方名称：** ssLinks
 * **官网：** [ssLinks - Register Now](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
 * **邀请码：** [使用邀请码注册ssLinks机场](https://go.travisbreaker34.dpdns.org/sslinks)
-* **备用链接：** [ssLinks - Register](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
 * **行业地位：** **专线接入**，**很早就上了毒药榜**的老牌专线机场。
 * 🎁 最新优惠码与测速见博客评测：[ssLinks 专线机场](https://travisblog.qzz.io/article/sslinks-review)
 
@@ -47,7 +46,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 ssLinks 账号](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)**
+1. **[点击这里注册 ssLinks 账号](https://go.travisbreaker34.dpdns.org/sslinks)**
 2. 根据您的设备下载对应客户端（Clash / Surge 等）。
 3. 导入订阅链接，享受顶级专线体验！
 
