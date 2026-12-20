@@ -10,8 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** ssLinks
-* **官网：** [ssLinks](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
-* **我的邀请码：** [https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
+* **官网：** [官网](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/sslinks)
+* **备用链接：** [备用链接](https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz#/register?code=5yubgbJ4)
 * **行业地位：** **专线接入**，**很早就上了毒药榜**的老牌专线机场。
 * 🎁 最新优惠码与测速见博客评测：[ssLinks 专线机场](https://travisblog.qzz.io/article/sslinks-review)
 
